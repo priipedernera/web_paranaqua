@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="bgFavicon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1B5E8F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E8BC0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect x="0" y="0" width="100" height="100" fill="url(#bgFavicon)" rx="20"/>
+  
+  <!-- Lotus flower icon centered -->
+  <g transform="translate(50, 50)">
+    <!-- Back petals -->
+    <ellipse cx="-18" cy="5" rx="9" ry="14" fill="#2E8BC0" transform="rotate(-25 -18 5)"/>
+    <ellipse cx="18" cy="5" rx="9" ry="14" fill="#2E8BC0" transform="rotate(25 18 5)"/>
+    
+    <!-- Middle layer - cyan petals -->
+    <ellipse cx="-14" cy="2" rx="8" ry="15" fill="#4ECDC4" transform="rotate(-18 -14 2)"/>
+    <ellipse cx="14" cy="2" rx="8" ry="15" fill="#5AC8BE" transform="rotate(18 14 2)"/>
+    
+    <!-- Middle layer - light green petals -->
+    <ellipse cx="-8" cy="-2" rx="7" ry="17" fill="#A8D08D" transform="rotate(-10 -8 -2)"/>
+    <ellipse cx="8" cy="-2" rx="7" ry="17" fill="#B8D99D" transform="rotate(10 8 -2)"/>
+    
+    <!-- Center petal -->
+    <ellipse cx="0" cy="-3" rx="6" ry="18" fill="#C5E1A5"/>
+    
+    <!-- Small accent petals on top -->
+    <ellipse cx="-4" cy="-10" rx="3" ry="6" fill="#4ECDC4" transform="rotate(-15 -4 -10)"/>
+    <ellipse cx="4" cy="-10" rx="3" ry="6" fill="#5AC8BE" transform="rotate(15 4 -10)"/>
+    
+    <!-- Center highlight -->
+    <circle cx="0" cy="10" r="2.5" fill="#1B5E8F" opacity="0.3"/>
+  </g>
+</svg>

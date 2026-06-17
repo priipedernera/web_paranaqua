@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background gradient (sky to water) -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#B0E0E6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ECDC4;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ECDC4;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#2E8BC0;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="mountainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1B5E8F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E8BC0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="800" height="600" fill="url(#skyGradient)"/>
+  
+  <!-- Mountains in background -->
+  <path d="M 0,350 L 200,250 L 350,320 L 500,200 L 650,280 L 800,220 L 800,600 L 0,600 Z" 
+        fill="url(#mountainGradient)" opacity="0.3"/>
+  
+  <!-- Mountains in middle -->
+  <path d="M 0,400 L 150,300 L 300,360 L 450,280 L 600,340 L 800,290 L 800,600 L 0,600 Z" 
+        fill="url(#mountainGradient)" opacity="0.5"/>
+  
+  <!-- Water/lake -->
+  <ellipse cx="400" cy="500" rx="350" ry="80" fill="url(#waterGradient)" opacity="0.7"/>
+  
+  <!-- Large water drops -->
+  <g opacity="0.8">
+    <!-- Drop 1 -->
+    <path d="M 150,120 Q 130,100 130,80 Q 130,60 150,40 Q 170,60 170,80 Q 170,100 150,120 Z" 
+          fill="#4ECDC4" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" 
+                        values="0,0; 0,10; 0,0" dur="3s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Drop 2 -->
+    <path d="M 400,80 Q 380,60 380,40 Q 380,20 400,0 Q 420,20 420,40 Q 420,60 400,80 Z" 
+          fill="#5AC8BE" opacity="0.7">
+      <animateTransform attributeName="transform" type="translate" 
+                        values="0,0; 0,15; 0,0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Drop 3 -->
+    <path d="M 650,140 Q 630,120 630,100 Q 630,80 650,60 Q 670,80 670,100 Q 670,120 650,140 Z" 
+          fill="#7BC143" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" 
+                        values="0,0; 0,12; 0,0" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Small bubbles -->
+  <circle cx="250" cy="450" r="8" fill="#FFFFFF" opacity="0.4">
+    <animate attributeName="cy" values="450;400;450" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.8;0.4" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="550" cy="480" r="6" fill="#FFFFFF" opacity="0.3">
+    <animate attributeName="cy" values="480;430;480" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.3;0.7;0.3" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="380" cy="460" r="10" fill="#FFFFFF" opacity="0.5">
+    <animate attributeName="cy" values="460;410;460" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Text overlay -->
+  <text x="400" y="550" text-anchor="middle" font-family="Poppins, Arial, sans-serif" 
+        font-size="36" font-weight="600" fill="#FFFFFF" opacity="0.9">
+    Pureza Natural
+  </text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+  <!-- Lotus flower icon - transparent background version -->
+  <g transform="translate(130, 85)">
+    <!-- Back petals (darkest layer) -->
+    <ellipse cx="-50" cy="15" rx="22" ry="35" fill="#2E8BC0" transform="rotate(-25 -50 15)"/>
+    <ellipse cx="50" cy="15" rx="22" ry="35" fill="#2E8BC0" transform="rotate(25 50 15)"/>
+    
+    <!-- Middle layer - cyan petals -->
+    <ellipse cx="-38" cy="5" rx="20" ry="38" fill="#4ECDC4" transform="rotate(-18 -38 5)"/>
+    <ellipse cx="38" cy="5" rx="20" ry="38" fill="#5AC8BE" transform="rotate(18 38 5)"/>
+    
+    <!-- Middle layer - light green petals -->
+    <ellipse cx="-22" cy="-5" rx="18" ry="42" fill="#A8D08D" transform="rotate(-10 -22 -5)"/>
+    <ellipse cx="22" cy="-5" rx="18" ry="42" fill="#B8D99D" transform="rotate(10 22 -5)"/>
+    
+    <!-- Center petal - lightest -->
+    <ellipse cx="0" cy="-8" rx="16" ry="45" fill="#C5E1A5"/>
+    
+    <!-- Small accent petals on top -->
+    <ellipse cx="-10" cy="-25" rx="8" ry="15" fill="#4ECDC4" transform="rotate(-15 -10 -25)"/>
+    <ellipse cx="10" cy="-25" rx="8" ry="15" fill="#5AC8BE" transform="rotate(15 10 -25)"/>
+    
+    <!-- Center highlight -->
+    <circle cx="0" cy="25" r="6" fill="#1B5E8F" opacity="0.3"/>
+  </g>
+  
+  <!-- PARANAQUA text -->
+  <g font-family="'Poppins', 'Arial Black', sans-serif" font-weight="700">
+    <text x="240" y="130" font-size="95" fill="#1B5E8F" letter-spacing="2">
+      PARAN
+    </text>
+    <text x="560" y="130" font-size="95" fill="#7BC143" letter-spacing="2">
+      A
+    </text>
+    <text x="635" y="130" font-size="95" fill="#1B5E8F" letter-spacing="2">
+      QUA
+    </text>
+  </g>
+  
+  <!-- AGUA MINERAL NATURAL text -->
+  <text x="240" y="190" font-family="'Poppins', Arial, sans-serif" font-size="32" font-weight="300" 
+        fill="#2E8BC0" letter-spacing="8" opacity="0.9">
+    AGUA MINERAL NATURAL
+  </text>
+</svg>
