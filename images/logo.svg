@@ -1,62 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
   <defs>
-    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" style="stop-color:#1B5E8F;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#2E8BC0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2874A6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1B5E8F;stop-opacity:1" />
     </linearGradient>
   </defs>
   
   <!-- Background -->
-  <rect x="0" y="0" width="1000" height="300" fill="url(#bgGradient)" rx="15"/>
+  <rect x="0" y="0" width="800" height="800" fill="url(#bgGradient)"/>
   
-  <!-- Lotus flower icon - improved design -->
-  <g transform="translate(130, 85)">
-    <!-- Back petals (darkest layer) -->
-    <ellipse cx="-50" cy="15" rx="22" ry="35" fill="#2E8BC0" transform="rotate(-25 -50 15)"/>
-    <ellipse cx="50" cy="15" rx="22" ry="35" fill="#2E8BC0" transform="rotate(25 50 15)"/>
+  <!-- Lotus flower icon centered at top -->
+  <g transform="translate(400, 180)">
+    <!-- Back layer - outer petals -->
+    <ellipse cx="-75" cy="20" rx="30" ry="50" fill="#2874A6" transform="rotate(-30 -75 20)" opacity="0.7"/>
+    <ellipse cx="75" cy="20" rx="30" ry="50" fill="#2874A6" transform="rotate(30 75 20)" opacity="0.7"/>
     
-    <!-- Middle layer - cyan petals -->
-    <ellipse cx="-38" cy="5" rx="20" ry="38" fill="#4ECDC4" transform="rotate(-18 -38 5)"/>
-    <ellipse cx="38" cy="5" rx="20" ry="38" fill="#5AC8BE" transform="rotate(18 38 5)"/>
+    <!-- Middle outer layer - cyan -->
+    <ellipse cx="-60" cy="10" rx="28" ry="55" fill="#4ECDC4" transform="rotate(-22 -60 10)"/>
+    <ellipse cx="60" cy="10" rx="28" ry="55" fill="#5AC8BE" transform="rotate(22 60 10)"/>
     
-    <!-- Middle layer - light green petals -->
-    <ellipse cx="-22" cy="-5" rx="18" ry="42" fill="#A8D08D" transform="rotate(-10 -22 -5)"/>
-    <ellipse cx="22" cy="-5" rx="18" ry="42" fill="#B8D99D" transform="rotate(10 22 -5)"/>
+    <!-- Middle layer - light green -->
+    <ellipse cx="-40" cy="0" rx="26" ry="60" fill="#A8D08D" transform="rotate(-14 -40 0)"/>
+    <ellipse cx="40" cy="0" rx="26" ry="60" fill="#B8D99D" transform="rotate(14 40 0)"/>
+    
+    <!-- Inner layer - lime green -->
+    <ellipse cx="-22" cy="-8" rx="24" ry="65" fill="#C5D96F" transform="rotate(-8 -22 -8)"/>
+    <ellipse cx="22" cy="-8" rx="24" ry="65" fill="#C5E1A5" transform="rotate(8 22 -8)"/>
     
     <!-- Center petal - lightest -->
-    <ellipse cx="0" cy="-8" rx="16" ry="45" fill="#C5E1A5"/>
+    <ellipse cx="0" cy="-12" rx="22" ry="68" fill="#D4E88A"/>
     
-    <!-- Small accent petals on top -->
-    <ellipse cx="-10" cy="-25" rx="8" ry="15" fill="#4ECDC4" transform="rotate(-15 -10 -25)"/>
-    <ellipse cx="10" cy="-25" rx="8" ry="15" fill="#5AC8BE" transform="rotate(15 10 -25)"/>
+    <!-- Top accent petals -->
+    <ellipse cx="-12" cy="-38" rx="10" ry="20" fill="#4ECDC4" transform="rotate(-12 -12 -38)"/>
+    <ellipse cx="12" cy="-38" rx="10" ry="20" fill="#5AC8BE" transform="rotate(12 12 -38)"/>
+    <ellipse cx="0" cy="-45" rx="8" ry="18" fill="#7BC143"/>
     
-    <!-- Center highlight -->
-    <circle cx="0" cy="25" r="6" fill="#1B5E8F" opacity="0.3"/>
+    <!-- Center detail -->
+    <ellipse cx="0" cy="35" r="8" fill="#1B5E8F" opacity="0.4"/>
   </g>
   
-  <!-- PARANAQUA text with improved spacing -->
-  <g font-family="'Poppins', 'Arial Black', sans-serif" font-weight="700">
-    <text x="240" y="130" font-size="95" fill="#FFFFFF" letter-spacing="2">
-      PARAN
-    </text>
-    <text x="560" y="130" font-size="95" fill="#7BC143" letter-spacing="2">
-      A
-    </text>
-    <text x="635" y="130" font-size="95" fill="#FFFFFF" letter-spacing="2">
-      QUA
+  <!-- PARANAQUA text centered -->
+  <g text-anchor="middle" font-family="'Poppins', 'Arial Black', sans-serif" font-weight="700">
+    <text x="400" y="430" font-size="110" letter-spacing="8">
+      <tspan fill="#FFFFFF">PARAN</tspan><tspan fill="#7BC143">A</tspan><tspan fill="#FFFFFF">QUA</tspan>
     </text>
   </g>
   
-  <!-- AGUA MINERAL NATURAL text with better spacing -->
-  <text x="240" y="190" font-family="'Poppins', Arial, sans-serif" font-size="32" font-weight="300" 
-        fill="#FFFFFF" letter-spacing="8" opacity="0.95">
+  <!-- AGUA MINERAL NATURAL subtitle -->
+  <text x="400" y="520" text-anchor="middle" font-family="'Poppins', Arial, sans-serif" 
+        font-size="42" font-weight="300" fill="#FFFFFF" letter-spacing="12" opacity="0.95">
     AGUA MINERAL NATURAL
   </text>
-  
-  <!-- Subtle decorative water drops -->
-  <g opacity="0.15">
-    <circle cx="920" cy="80" r="12" fill="#FFFFFF"/>
-    <circle cx="950" cy="120" r="8" fill="#FFFFFF"/>
-    <circle cx="970" cy="180" r="10" fill="#FFFFFF"/>
-  </g>
 </svg>

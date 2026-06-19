@@ -73,13 +73,13 @@ ul {
     top: 0;
     left: 0;
     width: 100%;
-    background-color: var(--white);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background-color: var(--primary-blue);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
     z-index: 1000;
 }
 
 .nav {
-    padding: 1rem 0;
+    padding: 0.8rem 0;
 }
 
 .nav-content {
@@ -89,9 +89,9 @@ ul {
 }
 
 .logo-img {
-    height: 60px;
+    height: 90px;
     width: auto;
-    max-width: 250px;
+    max-width: 350px;
     object-fit: contain;
 }
 
@@ -103,12 +103,12 @@ ul {
 
 .nav-link {
     font-weight: 500;
-    color: var(--text-dark);
+    color: var(--white);
     transition: var(--transition);
 }
 
 .nav-link:hover {
-    color: var(--primary-blue);
+    color: var(--accent-green);
 }
 
 .hamburger {
@@ -124,7 +124,7 @@ ul {
 .hamburger span {
     width: 25px;
     height: 3px;
-    background-color: var(--primary-blue);
+    background-color: var(--white);
     transition: var(--transition);
 }
 
@@ -138,7 +138,7 @@ ul {
     background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 50%, var(--accent-cyan) 100%);
     background-size: 400% 400%;
     animation: gradientShift 15s ease infinite;
-    margin-top: 70px;
+    margin-top: 95px;
     overflow: hidden;
 }
 
@@ -581,8 +581,8 @@ ul {
 }
 
 .footer-logo {
-    height: 60px;
-    max-width: 250px;
+    height: 90px;
+    max-width: 350px;
     margin-bottom: 1rem;
     object-fit: contain;
 }
@@ -628,15 +628,15 @@ ul {
 @media (max-width: 968px) {
     .nav-menu {
         position: fixed;
-        top: 70px;
+        top: 90px;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 70px);
-        background-color: var(--white);
+        height: calc(100vh - 90px);
+        background-color: var(--primary-blue);
         flex-direction: column;
         padding: 2rem;
         transition: var(--transition);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
     }
     
     .nav-menu.active {

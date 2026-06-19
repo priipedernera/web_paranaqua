@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
   <defs>
-    <linearGradient id="bgFavicon" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bgFavicon" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" style="stop-color:#1B5E8F;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#2E8BC0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2874A6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1B5E8F;stop-opacity:1" />
     </linearGradient>
   </defs>
   
@@ -11,26 +12,31 @@
   
   <!-- Lotus flower icon centered -->
   <g transform="translate(50, 50)">
-    <!-- Back petals -->
-    <ellipse cx="-18" cy="5" rx="9" ry="14" fill="#2E8BC0" transform="rotate(-25 -18 5)"/>
-    <ellipse cx="18" cy="5" rx="9" ry="14" fill="#2E8BC0" transform="rotate(25 18 5)"/>
+    <!-- Back layer - outer petals -->
+    <ellipse cx="-20" cy="5" rx="8" ry="13" fill="#2874A6" transform="rotate(-30 -20 5)" opacity="0.7"/>
+    <ellipse cx="20" cy="5" rx="8" ry="13" fill="#2874A6" transform="rotate(30 20 5)" opacity="0.7"/>
     
-    <!-- Middle layer - cyan petals -->
-    <ellipse cx="-14" cy="2" rx="8" ry="15" fill="#4ECDC4" transform="rotate(-18 -14 2)"/>
-    <ellipse cx="14" cy="2" rx="8" ry="15" fill="#5AC8BE" transform="rotate(18 14 2)"/>
+    <!-- Middle outer layer - cyan -->
+    <ellipse cx="-16" cy="3" rx="7" ry="14" fill="#4ECDC4" transform="rotate(-22 -16 3)"/>
+    <ellipse cx="16" cy="3" rx="7" ry="14" fill="#5AC8BE" transform="rotate(22 16 3)"/>
     
-    <!-- Middle layer - light green petals -->
-    <ellipse cx="-8" cy="-2" rx="7" ry="17" fill="#A8D08D" transform="rotate(-10 -8 -2)"/>
-    <ellipse cx="8" cy="-2" rx="7" ry="17" fill="#B8D99D" transform="rotate(10 8 -2)"/>
+    <!-- Middle layer - light green -->
+    <ellipse cx="-11" cy="0" rx="6.5" ry="16" fill="#A8D08D" transform="rotate(-14 -11 0)"/>
+    <ellipse cx="11" cy="0" rx="6.5" ry="16" fill="#B8D99D" transform="rotate(14 11 0)"/>
+    
+    <!-- Inner layer - lime green -->
+    <ellipse cx="-6" cy="-2" rx="6" ry="17" fill="#C5D96F" transform="rotate(-8 -6 -2)"/>
+    <ellipse cx="6" cy="-2" rx="6" ry="17" fill="#C5E1A5" transform="rotate(8 6 -2)"/>
     
     <!-- Center petal -->
-    <ellipse cx="0" cy="-3" rx="6" ry="18" fill="#C5E1A5"/>
+    <ellipse cx="0" cy="-3" rx="5.5" ry="18" fill="#D4E88A"/>
     
-    <!-- Small accent petals on top -->
-    <ellipse cx="-4" cy="-10" rx="3" ry="6" fill="#4ECDC4" transform="rotate(-15 -4 -10)"/>
-    <ellipse cx="4" cy="-10" rx="3" ry="6" fill="#5AC8BE" transform="rotate(15 4 -10)"/>
+    <!-- Top accent petals -->
+    <ellipse cx="-3" cy="-10" rx="2.5" ry="5" fill="#4ECDC4" transform="rotate(-12 -3 -10)"/>
+    <ellipse cx="3" cy="-10" rx="2.5" ry="5" fill="#5AC8BE" transform="rotate(12 3 -10)"/>
+    <ellipse cx="0" cy="-12" rx="2" ry="4.5" fill="#7BC143"/>
     
-    <!-- Center highlight -->
-    <circle cx="0" cy="10" r="2.5" fill="#1B5E8F" opacity="0.3"/>
+    <!-- Center detail -->
+    <circle cx="0" cy="9" r="2" fill="#1B5E8F" opacity="0.4"/>
   </g>
 </svg>
